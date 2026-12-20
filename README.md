@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Ayush Kumar Jha 👋
 
-<!--
-**ayushjha4605/ayushjha4605** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+BS student in **Computer Science & Data Analytics at IIT Patna** (Class of 2028), interested in **Data Science and ML Engineering**.
 
-Here are some ideas to get you started:
+- 🎓 CGPA 9.2–9.4 · 6th semester
+- 🛠️ Python · PyTorch · TensorFlow · scikit-learn · SQL
+- 🔭 Currently seeking a **2–3 month research internship under a professor** (remote preferred), in ML / Data Science
+- 🌱 Focus areas: deep learning, NLP, computer vision, recommender systems
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured projects
+- [Plant Disease Detection](https://github.com/ayushjha4605/plant-disease-detection) — PyTorch CNN, 15 PlantVillage classes, Streamlit app
+- [Sentiment Analyzer](https://github.com/ayushjha4605/sentiment-analyzer) — BiLSTM (PyTorch) + NLTK, movie-review sentiment with confidence scores
+- [Image Classifier](https://github.com/ayushjha4605/image-classifier) — custom CNN on CIFAR-10
+- [Movie Recommender](https://github.com/ayushjha4605/movie-recommender) — item-based collaborative filtering on MovieLens
