@@ -1,6 +1,6 @@
 # Hi, I'm Ayush Kumar Jha 👋
 
-BS student in **Computer Science & Data Analytics at IIT Patna** (Class of 2028), interested in **Data Science and ML Engineering**.
+Student of **Computer Science & Data Analytics at IIT Patna** (Class of 2028), interested in **Data Science and ML Engineering**.
 
 - 🎓 CPI 9.14/10 through Semester IV · 6th semester
 - 🛠️ Python · PyTorch · TensorFlow · scikit-learn · SQL
